@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <link rel="stylesheet" href="./a.css">
+  <title>Мир котов</title>
+  <style>
+    </style>
+</head>
+<body>
+    <header class="header">
+  <div class="logo"> Мур-Мур</div>
+  <ul class="nav-links">
+    <li><a href="#">Главная</a></li>
+    <li><a href="#breeds">Породы</a></li>
+    <li><a href="#facts">Факты</a></li>
+    <li><a href="#subscribe">Подписка</a></li>
+  </ul>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Коты</h1>
+    <p><strong>Пушистые, мурчащие и очень крутые.</strong> <span>Узнайте больше о наших любимцах!</span></p>
+    <a href="#subscribe" class="btn">Получить новости</a>
+  </section>
+
+  
+  <section id="breeds" class="breeds">
+    <h2>Популярные породы</h2>
+    <div class="grid-cats">
+      <div class="cat-card">
+        <img src="./1.jpg" alt="Мейн-кун - крупная пушистая кошка">
+        <h3>Мейн-кун</h3>
+        <p>Добрый гигант с кисточками на ушах. Любит воду и отлично ладит с детьми.</p>
+      </div>
+      <div class="cat-card">
+        <img src="./2.jpg" alt="Британская короткошёрстная">
+        <h3>Британец</h3>
+        <p>Плюшевая шубка и спокойный характер. Идеальный компаньон для дома.</p>
+      </div>
+      <div class="cat-card">
+        <img src="./3.jpg" alt="Сиамская кошка">
+        <h3>Сиамская</h3>
+        <p>Голубоглазая красавица. Очень общительная и преданная хозяину.</p>
+      </div>
+    </div>
+  </section>
+
+ 
+  <section id="facts" class="facts">
+    <div class="facts-container">
+      <h2>Интересные факты о кошках</h2>
+      <div class="facts-list">
+        <ol>
+          <li><strong>Спят 70% жизни</strong> — кошки проводят во сне примерно 13–16 часов в сутки.</li>
+          <li><strong>Мурлыканье лечит</strong> — вибрации частотой 20–140 Гц ускоряют заживление костей.</li>
+          <li><strong>Усы помогают ориентироваться</strong> — вибриссы чувствуют малейшие изменения воздуха.</li>
+          <li><strong>Прыжок в 6 раз длиннее тела</strong> — кошки удивительные акробаты.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="subscribe" class="subscribe">
+    <h2> КотоНовости</h2>
+    <p>Подпишитесь на <strong>еженедельную порцию</strong> милоты и полезных советов!</p>
+    <form action="#" method="post">
+      <div class="form-group">
+        <label for="name">Ваше имя</label>
+        <input type="text" id="name" name="name" placeholder="Например, Мурзик" required>
+      </div>
+      <div class="form-group">
+        <label for="email">Email *</label>
+        <input type="email" id="email" name="email" placeholder="kotolub@example.com" required>
+      </div>
+      <button type="submit" class="btn-submit">Подписаться →</button>
+    </form>
+    <p style="font-size: 0.8rem; margin-top: 1rem;"><em>Никакого спама, только лапки и хвосты.</em></p>
+  </section>
+</main>
+
+<footer>
+  <p> «Мир котиков» | С любовью к пушистым друзьям</p>
+  <p>Все фотографии взяты с <span>picsum.photos</span> (демо)</p>
+</footer>
+
+</body>
+</html>
